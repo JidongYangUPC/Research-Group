@@ -1,0 +1,24 @@
+{{ $data := eq .Section "datasets" }}
+<div class="wrap page">
+  <h1>{{ if $data }}Datasets{{ else }}News{{ end }}</h1>
+  {{ .Content }}
+  {{ $pages := .Paginate .RegularPages.ByDate.Reverse }}
+  {{ range $pages.Pages }}
+    <article class="entry {{ if $data }}model{{ end }}">
+      {{ if $data }}
+        {{ $link := .RelPermalink }}
+        {{ with .Resources.GetMatch "featured*" }}
+          {{ $img := .Fit "1000x540 webp q94" }}
+          <a href="{{ $link }}" tabindex="-1" aria-hidden="true"><img alt="" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"></a>
+        {{ end }}
+      {{ else }}{{ partial "date" . }}{{ end }}
+      <div>
+        {{ if $data }}{{ partial "date" . }}{{ end }}
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p>{{ .Params.summary | markdownify }}</p>
+        {{ if $data }}<a class="more" href="{{ .RelPermalink }}">View dataset →</a>{{ else }}{{ partial "byline" . }}{{ end }}
+      </div>
+    </article>
+  {{ end }}
+  {{ partial "pagination" . }}
+</div>

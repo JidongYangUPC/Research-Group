@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div id="profile-page" class="wrap page archive">
+  {{ if .File }}<h1>Author profile</h1>{{ partial "profile" . }}{{ else }}<h1>{{ .Title }}</h1>{{ end }}
+  <ul>{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ partial "date" . }}</li>{{ end }}</ul>
+</div>
+{{ end }}

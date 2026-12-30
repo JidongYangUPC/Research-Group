@@ -1,0 +1,24 @@
+{{ $data := eq .Section "datasets" }}
+<article class="detail">
+  <a class="more" href="/{{ .Section }}/">← {{ if $data }}Datasets{{ else }}News{{ end }}</a>
+  <h1>{{ .Title }}</h1>
+  <div class="meta">
+    {{ partial "date" . }}{{ partial "byline" . }}
+    {{ with .Params.updated }}<span>Updated {{ time.Format "Jan 2, 2006" . }}</span>{{ end }}
+    {{ range .GetTerms "tags" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  </div>
+  {{ if $data }}
+    {{ with index (findRE "https://github[.]com/[^\\\"<> ]+" .Content) 0 }}<div class="actions"><a class="button" href="{{ . }}">Model files on GitHub ↗</a><a href="#references">Cite this dataset ↓</a></div>{{ end }}
+    {{ if not .Params.image.preview_only }}
+      {{ with .Resources.GetMatch "featured.*" }}
+        {{ $sm := .Resize "1600x webp q95" }}
+        <figure><a href="{{ .RelPermalink }}"><img src="{{ $sm.RelPermalink }}" width="{{ $sm.Width }}" height="{{ $sm.Height }}" alt="{{ $.Title }}" loading="lazy"></a></figure>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  <div class="article-style prose" id="content">
+    {{ .Content }}
+    {{ range where (.Resources.ByType "page") ".Params.active" "!=" false }}{{ .Content }}{{ end }}
+  </div>
+  {{ if $data }}{{ partial "socials" (site.GetPage "/authors/admin") }}{{ end }}
+</article>

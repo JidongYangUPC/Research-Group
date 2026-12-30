@@ -1,0 +1,28 @@
+{{ $data := .page.Params.content }}
+<section class="contact-block" id="contact">
+  {{ if .home }}<div class="bar"><h2>{{ .page.Title }}</h2><a class="more" href="/contact/">Contact details →</a></div>
+  {{ else }}<h1>{{ .page.Title }}</h1>{{ .page.Content }}{{ end }}
+  <div class="contact-grid">
+    <div>
+      <h3>{{ if .home }}Get in touch{{ else }}Jidong Yang{{ end }}</h3>
+      <dl>
+        <dt><i class="fas fa-envelope" aria-hidden="true"></i>Email</dt><dd id="person-email"><a href="mailto:{{ $data.email }}">{{ $data.email }}</a></dd>
+        <dt><i class="fas fa-phone" aria-hidden="true"></i>Phone</dt><dd id="person-telephone"><a href="tel:{{ $data.phone }}">{{ $data.phone }}</a></dd>
+        <dt><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Office</dt><dd id="person-address">{{ with $data.address }}{{ .street }}, {{ .city }}, {{ .region }} {{ .postcode }}, {{ .country }}{{ end }}{{ with $data.directions }}<span class="directions"><i class="fas fa-compass" aria-hidden="true"></i>{{ . }}</span>{{ end }}</dd>
+      </dl>
+      <div class="socials"><a href="{{ $data.appointment_url }}"><i class="fas fa-calendar-check" aria-hidden="true"></i> Book an appointment</a>{{ range $data.contact_links }}<a href="{{ .link }}"><i class="{{ .icon_pack }} fa-{{ .icon }}" aria-hidden="true"></i> {{ .name }}</a>{{ end }}</div>
+      {{ if not .home }}{{ partial "socials" (site.GetPage "/authors/admin") }}{{ end }}
+      <a class="more" href="/people/#openings">Graduate openings →</a>
+    </div>
+    {{ if eq $data.form.provider "netlify" }}
+    <form name="contact" method="post" netlify netlify-honeypot="_gotcha">
+      <h3>Send a message</h3>
+      <label for="inputName">Name</label><input id="inputName" type="text" name="name" required autocomplete="name">
+      <label for="inputEmail">Email</label><input id="inputEmail" type="email" name="email" required autocomplete="email">
+      <label for="inputMessage">Message</label><textarea id="inputMessage" name="message" rows="5" required></textarea>
+      <label hidden>Leave this field blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <button type="submit" class="button">Send <span aria-hidden="true">→</span></button>
+    </form>
+    {{ end }}
+  </div>
+</section>

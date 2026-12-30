@@ -1,0 +1,28 @@
+{{ $group := site.GetPage "/people/index.md" }}
+{{ $logo := ($group.Resources.GetMatch "people.assets/grouplogo.png").Resize "204x webp q94" }}
+<header id="navbar-main">
+  <div class="wrap mast">
+    <a class="brand" href="/#about">
+      <img src="{{ $logo.RelPermalink }}" width="{{ $logo.Width }}" height="{{ $logo.Height }}" alt="CSGroup@UPC">
+      <span>CSGroup<small>China University of Petroleum (East&nbsp;China)</small></span>
+    </a>
+    <button hidden class="menu-toggle icon" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+    </button>
+    <nav id="navbar-content" aria-label="Main">
+      {{ range site.Menus.main }}
+        {{ $home := hasPrefix .URL "#" }}
+        {{ $link := cond $home (printf "/%s" .URL) (.URL | relURL) }}
+        <a href="{{ $link }}" {{ if or (and $home $.IsHome) (and (not $home) (hasPrefix $.RelPermalink $link)) }}aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    <button hidden class="open-search icon" aria-label="Search" aria-haspopup="dialog" aria-controls="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l6 6"/></svg>
+    </button>
+  </div>
+</header>
+<dialog id="search" aria-labelledby="search-label">
+  <div class="bar"><h2 id="search-label">Search</h2><button class="close-search icon" aria-label="Close search">×</button></div>
+  <div id="search-box"><input id="search-query" aria-label="Search site" type="search" placeholder="Search topics, people, publications…" autocomplete="off"></div>
+  <p id="search-status" role="status"></p><ul id="search-hits"></ul>
+</dialog>

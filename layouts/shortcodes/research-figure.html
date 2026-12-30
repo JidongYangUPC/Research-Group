@@ -14,6 +14,6 @@
     <a href="{{ $image.RelPermalink }}" aria-label="View original: {{ .Get `alt` }}">
       <img src="{{ $preview.RelPermalink }}" width="{{ $preview.Width }}" height="{{ $preview.Height }}" alt="{{ .Get `alt` }}" loading="lazy" decoding="async">
     </a>
-    {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+    <figcaption><span>{{ .Get "caption" | default (.Get "alt" | replaceRE " — research figure$" "") }}</span><a href="{{ $image.RelPermalink }}">Original ↗</a></figcaption>
   </figure>
 {{- end -}}

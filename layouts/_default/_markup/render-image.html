@@ -1,0 +1,12 @@
+{{- $original := .Page.Resources.GetMatch (strings.TrimPrefix "./" .Destination) -}}
+{{- $alt := .Text | plainify -}}
+<figure>
+{{- if $original }}
+  {{ $im := $original }}
+  {{ if and (not (in (slice "svg" "gif") $original.MediaType.SubType)) (gt $original.Width 2000) }}{{ $im = $original.Resize "2000x webp q95" }}{{ end }}
+  <a href="{{ $original.RelPermalink }}"><img src="{{ $im.RelPermalink }}" alt="{{ $alt }}" width="{{ $im.Width }}" height="{{ $im.Height }}" loading="lazy" decoding="async"></a>
+{{- else }}
+  <a href="{{ .Destination }}"><img src="{{ .Destination }}" alt="{{ $alt }}" loading="lazy"></a>
+{{- end }}
+<figcaption>{{ .Title | default $alt }}</figcaption>
+</figure>

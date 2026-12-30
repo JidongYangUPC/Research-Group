@@ -18,8 +18,8 @@ marketing:
     site_type: Organization
     local_business_type: ''
     org_name: ''
-    description: 'JidongYang'
-    twitter: 'wowchemy'
+    description: 'Computational seismology at China University of Petroleum (East China). Jidong Yang and his group study seismic imaging and inversion across scales.'
+    twitter: ''
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -35,7 +35,7 @@ header:
     align: r
     show_logo: true
     show_language: false
-    show_day_night: true
+    show_day_night: false
     show_search: true
     highlight_active_link: false
 
@@ -70,7 +70,7 @@ features:
   privacy_pack:
     enable: false
   repository:
-    url: 'https://github.com/<username>/<repository>'
+    url: 'https://github.com/JidongYangUPC/Research-Group'
     content_dir: content
     branch: main
   avatar:

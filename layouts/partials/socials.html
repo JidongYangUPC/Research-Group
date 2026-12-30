@@ -1,0 +1,3 @@
+<div class="socials">{{ range .Params.social }}
+  <a href="{{ .link }}"><i class="{{ .icon_pack }} fa-{{ .icon }}" aria-hidden="true"></i> {{ index (dict "envelope" "Email" "graduation-cap" "Google Scholar" "github" "GitHub" "linkedin" "LinkedIn") .icon | default .icon }}</a>
+{{ end }}</div>

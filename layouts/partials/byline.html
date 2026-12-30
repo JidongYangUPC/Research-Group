@@ -1,0 +1,4 @@
+{{ range .Params.authors }}
+  {{ $user := site.GetPage (printf "/authors/%s" (urlize .)) }}
+  {{ if $user }}<a class="author" href="{{ $user.RelPermalink }}">{{ $user.Title }}</a>{{ else }}<span>{{ . }}</span>{{ end }}
+{{ end }}

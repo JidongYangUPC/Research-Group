@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode | default "en-us" }}">
+{{ partial "site_head" . }}
+<body id="top" class="{{ .Params.design.css_class }}" data-section="{{ .Section }}">
+  <a href="#main" class="skip">Skip to content</a>
+  {{ partial "masthead" . }}
+  <main class="page-body" id="main" tabindex="-1">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <div class="page-footer"><div class="wrap">
+    <nav aria-label="Footer"><a href="/#profile">Jidong Yang</a><a href="/people/#openings">Openings</a><a href="/contact/">Contact</a><a href="/index.xml">RSS</a><a href="#top">Back to top ↑</a></nav>
+    {{ partial "site_footer" . }}
+  </div></div>
+  {{ $app := resources.Get "js/group.js" | minify | fingerprint }}
+  <script defer src="{{ $app.RelPermalink }}"></script>
+</body>
+</html>

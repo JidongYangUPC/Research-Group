@@ -1,0 +1,78 @@
+{{ define "main" }}
+{{ $home := site.GetPage "/home/index.md" }}
+{{ $author := site.GetPage "/authors/admin" }}
+{{ $research := site.GetPage "/research/index.md" }}
+<section id="about" class="hero" aria-labelledby="mentor-name">
+  <div class="wrap mentor">
+    <div class="identity">
+      <h1 id="mentor-name">{{ $author.Title }}</h1>
+      <div class="roles">
+        <p class="position">{{ $author.Params.role }}</p>
+        <p class="supervision">{{ $home.Params.supervision }}</p>
+      </div>
+    </div>
+    <div class="biography">
+      <p class="group-intro">{{ $home.Params.intro }}</p>
+      <div class="actions">
+        <a class="button" href="#profile">Full profile <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="/uploads/resume.pdf" download="Jidong-Yang-CV.pdf" aria-label="Download CV (PDF)"><i class="fas fa-download" aria-hidden="true"></i> Download CV</a>
+        <a class="more" href="/research/">Research <span aria-hidden="true">→</span></a>
+        <a class="more" href="/people/">Group <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="mentor-portrait">
+      {{ with $author.Resources.GetMatch "avatar*" }}
+      <div class="globe">
+        <img class="earth" width="{{ .Width }}" height="{{ .Height }}" src="{{ .RelPermalink }}" alt="Cross section of the Earth" loading="eager" fetchpriority="high">
+      </div>
+      {{ end }}
+      <nav class="mentor-links" aria-label="{{ $author.Title }}'s academic links">
+        {{ partial "socials" $author }}
+      </nav>
+    </div>
+  </div>
+</section>
+<section class="features"><div class="wrap">
+  <div class="bar"><h2>Selected research</h2><a class="more" href="/research/">All topics →</a></div>
+  <div class="triptych">
+  {{ range $home.Params.spotlights }}
+    {{ $topic := $research.Resources.GetMatch (printf "%s.md" .source) }}
+    {{ $photo := $research.Resources.GetMatch (printf "%s.assets/%s" .source .image) }}
+    {{ $preview := $photo.Fit "860x490 webp q92" }}
+    <a href="{{ $research.RelPermalink }}#{{ $topic.File.ContentBaseName }}">
+      <div class="plate"><img width="{{ $preview.Width }}" height="{{ $preview.Height }}" src="{{ $preview.RelPermalink }}" loading="lazy" alt=""></div>
+      <h3>{{ $topic.Title }} <span aria-hidden="true">→</span></h3>
+      <p>{{ .blurb }}</p>
+    </a>
+  {{ end }}
+  </div>
+</div></section>
+<div class="wrap digest">
+  <section>
+    <div class="bar"><h2>Publications</h2><a class="more" href="/publication/">All papers →</a></div>
+    {{ with (site.GetPage "/publication/index.md").Resources.GetMatch "publications.md" }}
+    <ol class="papers">
+      {{ range $i, $item := first 3 (findRE "(?s)<li>.*?</li>" (index (findRE "(?s)<ol[^>]*>.*?</ol>" .Content) 0)) }}
+        <li><a href="/publication/#journal-{{ add $i 1 }}">{{ $item | replaceRE "(?s)</?(li|p)>" "" | replaceRE "<a [^>]+>|</a>" "" | safeHTML }}</a></li>
+      {{ end }}
+    </ol>
+    {{ end }}
+  </section>
+  <section>
+    <div class="bar"><h2>News</h2><a class="more" href="/post/">All news →</a></div>
+    {{ range first 3 (where site.RegularPages "Section" "post").ByDate.Reverse }}
+      <a class="brief" href="{{ .RelPermalink }}">{{ partial "date" . }}<strong>{{ .Title }}</strong></a>
+    {{ end }}
+  </section>
+</div>
+<section class="wrap model-links"><h2>Datasets</h2>
+  {{ range (where site.RegularPages "Section" "datasets").ByDate.Reverse }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+</section>
+<div class="wrap cv">
+  {{ partial "profile" $author }}
+  {{ range where ($home.Resources.ByType "page") ".Params.active" "!=" false }}
+    {{ if eq .Params.widget "contact" }}{{ partial "contact-panel" (dict "page" . "home" true) }}
+    {{ else if ne .Params.widget "about" }}{{ partial "timeline" . }}{{ end }}
+  {{ end }}
+</div>
+{{ end }}

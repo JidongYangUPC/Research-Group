@@ -1,0 +1,20 @@
+<section class="timeline" id="{{ .File.ContentBaseName }}">
+  <h2>{{ .Title }}</h2>
+  <div>
+    {{ .Content }}
+    {{ $items := .Params.experience | default .Params.item }}
+    {{ range sort $items "date_start" "desc" }}
+      <div class="event">
+        <span>{{ time.Format "Jan 2006" .date_start }}{{ with .date_end }} – {{ time.Format "Jan 2006" . }}{{ else }}{{ if .company }} – Present{{ end }}{{ end }}</span>
+        <div>
+          {{ with .company_logo }}{{ with resources.Get (printf "media/icons/brands/%s.svg" .) }}<img width="44" height="44" loading="lazy" src="{{ .RelPermalink }}" alt="">{{ end }}{{ end }}
+          <strong>{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</strong><br>
+          {{ $org := .company | default .organization }}
+          {{ with .company_url | default .organization_url }}<a href="{{ . }}">{{ $org }}</a>{{ else }}{{ $org }}{{ end }}{{ with .location }} · {{ . }}{{ end }}
+          {{ with .description }}<div class="description">{{ . | markdownify }}</div>{{ end }}
+          {{ with .certificate_url }}<a href="{{ . }}">Certificate</a>{{ end }}
+        </div>
+      </div>
+    {{ end }}
+  </div>
+</section>

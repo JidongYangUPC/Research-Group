@@ -1,0 +1,16 @@
+<section id="profile" class="profile">
+  <div>
+    {{ with .Resources.GetMatch "avatar*" }}<img src="{{ .RelPermalink }}" width="130" height="130" alt="{{ $.Title }}" loading="lazy">{{ end }}
+    <h2>{{ .Title }}</h2><strong>{{ .Params.role }}</strong>
+    {{ range .Params.organizations }}<p><a href="{{ .url }}">{{ .name }}</a></p>{{ end }}
+    {{ partial "socials" . }}
+  </div>
+  <div>
+    <div class="bar"><h3>Curriculum Vitae</h3><a href="/uploads/resume.pdf" download="Jidong-Yang-CV.pdf" class="more"><i class="fas fa-download" aria-hidden="true"></i> Download CV</a></div>
+    {{ .Content }}
+    <h3>Interests</h3>
+    <ul>{{ range .Params.interests }}<li>{{ . }}</li>{{ end }}</ul>
+    <h3>Education</h3>
+    {{ range .Params.education.courses }}<div class="event"><span>{{ .year }}</span><div><i class="fas fa-graduation-cap" aria-hidden="true"></i><strong>{{ .course }}</strong><br>{{ .institution }}</div></div>{{ end }}
+  </div>
+</section>

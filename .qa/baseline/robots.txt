@@ -1,3 +1,0 @@
-User-agent: *
-
-Sitemap: http://127.0.0.1:8830/sitemap.xml

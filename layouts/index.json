@@ -1,0 +1,97 @@
+{{- /* Generate the search index. */ -}}
+{{- $index := slice -}}
+{{- $pages := site.RegularPages -}}
+{{- /* Add the index page of multi-page content separately since it's not in RegularPages above. */ -}}
+{{- $pages := $pages | union (where (where site.Pages "Kind" "section") "Type" "book") -}}
+{{- /* Add author pages to index so their bios can be searched. Hide empty `/authors/` node. */ -}}
+{{- $pages := $pages | union (where (where site.Pages "Section" "authors") "Params.superuser" "!=" nil) -}}
+
+{{- range $pages -}}
+  {{- /* Do not index drafts or private pages. */ -}}
+  {{- if and (not .Draft) (not .Params.private) | and (ne .Params.searchable false) -}}
+
+    {{- /* Generate page description. */ -}}
+    {{- $desc := "" -}}
+    {{- if .Params.summary -}}
+      {{- $desc = .Params.summary -}}
+    {{- else if .Params.abstract -}}
+      {{- $desc = .Params.abstract -}}
+    {{- else -}}
+      {{- $desc = .Summary -}}
+    {{- end -}}
+
+    {{- $authors := .Params.authors -}}
+    {{- $title := .Title}}
+    {{- $rel_permalink := .RelPermalink -}}
+    {{- $permalink := .Permalink -}}
+
+    {{/* Correct the title and URL for author profile pages. */}}
+    {{- if eq .Section "authors" -}}
+      {{- $username := path.Base .File.Dir -}}
+      {{- with site.GetPage (printf "/authors/%s" $username) -}}
+        {{- $permalink = .Permalink -}}
+        {{- $rel_permalink = .RelPermalink -}}
+      {{- end -}}
+    {{- else -}}
+      {{/* Include a user's display name rather than username where possible. */}}
+      {{- if .Params.authors -}}
+        {{- $authorLen := len .Params.authors -}}
+        {{- if gt $authorLen 0 -}}
+          {{- $authors = slice -}}
+            {{- range $k, $v := .Params.authors -}}
+              {{- $person_page_path := (printf "/authors/%s" (urlize $v)) -}}
+              {{- $person_page := site.GetPage $person_page_path -}}
+              {{- if and $person_page $person_page.File -}}
+                {{- $authors = $authors | append $person_page.Title -}}
+              {{- else -}}
+                {{- $authors = $authors | append ($v | plainify) -}}
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+    {{- end -}}
+
+    {{- $content := .Plain -}}
+    {{- range where (.Resources.ByType "page") ".Params.active" "!=" false -}}
+      {{- $content = printf "%s %s %s" $content .Title .Plain -}}
+    {{- end -}}
+    {{- if eq .RelPermalink "/research/" -}}
+      {{- range where (.Resources.ByType "page") ".Params.active" "!=" false -}}
+        {{- if ne .File.ContentBaseName "research-overview" -}}
+          {{- $suffix := printf "#%s" (replace .File.ContentBaseName " " "%20") -}}
+          {{- $index = $index | append (dict "objectID" .File.UniqueID "permalink" (print $permalink $suffix) "relpermalink" (print $rel_permalink $suffix) "section" "research" "title" .Title "content" (.Content | replaceRE "(?s)<figure.*?</figure>" " " | plainify | htmlUnescape) "authors" .Params.authors "tags" .Params.tags) -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $content = "Research topics" -}}
+    {{- end -}}
+    {{- if eq .RelPermalink "/people/" -}}
+      {{- $directory := partial "members" (dict "page" . "section" (.Resources.GetMatch "people.md")) -}}
+      {{- range findRE "(?s)<article id=\"member-.*?</article>" $directory -}}
+        {{- $id := index (split . "\"") 1 -}}
+        {{- $name := index (findRE "<h[56][^>]*>.*?</h[56]>" .) 0 | plainify -}}
+        {{- $body := . | replaceRE "<summary>.*?</summary>" " " | replaceRE "<[^>]*>" " " | htmlUnescape -}}
+        {{- $index = $index | append (dict "objectID" $id "permalink" (print $permalink "#" $id) "relpermalink" (print $rel_permalink "#" $id) "section" "people" "title" $name "content" $body) -}}
+      {{- end -}}
+      {{- $content = "Group members, doctoral students, master's students, alumni, openings and graduate applications" -}}
+    {{- end -}}
+    {{- if eq .RelPermalink "/publication/" -}}
+      {{- $papers := partial "papers" (.Resources.GetMatch "publications.md") -}}
+      {{- range findRE "(?s)<li id=\"[^\"]+\"[^>]*>.*?</li>" $papers -}}
+        {{- $id := index (split . "\"") 1 -}}
+        {{- $kind := cond (hasPrefix $id "journal-") "Journal paper" "Conference abstract" -}}
+        {{- $name := printf "%s %s" $kind (index (split $id "-") 1) -}}
+        {{- $index = $index | append (dict "objectID" $id "permalink" (print $permalink "#" $id) "relpermalink" (print $rel_permalink "#" $id) "section" "publication" "title" $name "content" (plainify . | htmlUnescape)) -}}
+      {{- end -}}
+      {{- $content = "Journal papers and international conference abstracts" -}}
+    {{- end -}}
+    {{- if eq .RelPermalink "/contact/" -}}
+      {{- with .Resources.GetMatch "contact.md" -}}
+        {{- $content = printf "%s %s %s %s" $content .Params.content.phone .Params.content.email .Params.content.directions -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $index = $index | append (dict "objectID" .File.UniqueID "date" .Date.UTC.Unix "publishdate" .PublishDate "lastmod" .Lastmod.UTC.Unix "expirydate" .ExpiryDate.UTC.Unix "lang" .Lang "permalink" $permalink "relpermalink" $rel_permalink "title" $title "summary" (plainify $desc | htmlUnescape) "content" ($content | htmlUnescape) "authors" $authors "kind" .Kind "type" .Type "section" .Section "tags" .Params.Tags "categories" .Params.Categories) -}}
+
+  {{- end -}}
+{{- end -}}
+
+{{- $index | jsonify -}}

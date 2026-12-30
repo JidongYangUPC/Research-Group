@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="wrap page archive">
+  <span class="eyebrow">404</span>
+  <h1>Page not found</h1>
+  <p>Check the address or search the site.</p>
+  <div class="actions"><a class="button" href="/">Home</a><button hidden class="button secondary open-search" aria-haspopup="dialog">Search</button></div>
+  <h2>Explore the site</h2>
+  <ul>{{ range site.Menus.main }}{{ if not (hasPrefix .URL "#") }}<li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>{{ end }}{{ end }}</ul>
+</div>
+{{ end }}

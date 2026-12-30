@@ -1,0 +1,13 @@
+<div class="wrap page archive">
+  <h1>{{ if eq .Section "publication_types" }}Publication types{{ else }}{{ .Title }}{{ end }}</h1>
+  {{ .Content }}
+  <ul>
+    {{ $pages := .Paginate .Pages }}
+    {{ range $pages.Pages }}<li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ if .IsPage }}{{ partial "date" . }}{{ partial "byline" . }}{{ end }}
+      {{ with .Params.summary }}<p>{{ . | markdownify }}</p>{{ end }}
+    </li>{{ else }}<li>No entries yet. <a href="/research/">Explore research →</a></li>{{ end }}
+  </ul>
+  {{ partial "pagination" . }}
+</div>

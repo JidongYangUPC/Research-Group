@@ -1,0 +1,25 @@
+{{/* Existing HTML can contain raw Unicode or percent-encoded file names.
+     Match the page resource, keeping the original path in the image link. */}}
+{{- $html := .section.Content | string -}}
+{{- range findRE "(?s)<article class=\"orial-people-card\">.*?</article>" $html -}}
+  {{- $name := index (findRE "<h[56][^>]*>.*?</h[56]>" .) 0 | plainify -}}
+  {{- $id := printf "member-%s" ($name | anchorize) -}}
+  {{- $html = replace $html . (replace . "<article " (printf "<article id=\"%s\" " $id)) -}}
+{{- end -}}
+{{- range .page.Resources.ByType "image" -}}
+  {{- $img := . -}}
+  {{- $encoded := replace (urlquery .Name) "+" "%20" | replaceRE "%2F" "/" -}}
+  {{- range uniq (slice .Name $encoded) -}}
+    {{- $marker := printf "src=\"%s\"" . -}}
+    {{- if in $html $marker -}}
+      {{- $thumb := $img.Fit "340x430 webp q88" -}}
+      {{- range findRE "<img [^>]+>" $html -}}
+        {{- if in . $marker -}}
+          {{- $tag := replace . $marker (printf "src=\"%s\"" $thumb.RelPermalink) -}}
+          {{- $html = replace $html . (printf "<a href=\"%s\">%s</a>" $img.RelPermalink $tag) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $html | safeHTML -}}

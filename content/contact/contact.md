@@ -53,4 +53,4 @@ design:
 
 **Welcome to join us !**
 
-<p class="rg-contact-intro{text-align: left;}">For research collaboration and graduate opportunities, contact the group using the form or details below.</p>
+<p class="rg-contact-intro">For research collaboration and graduate opportunities, contact the group using the form or details below.</p>

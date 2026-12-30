@@ -8,6 +8,7 @@ tags: [Models]
 categories: []
 projects: []
 date: "2019-02-05T00:00:00Z"
+updated: "2019-09-05"
 lastMod: "2019-09-05T00:00:00Z"
 image:
   preview_only: true

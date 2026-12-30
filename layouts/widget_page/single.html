@@ -1,0 +1,33 @@
+{{ define "main" }}
+<div class="wrap page">
+  {{ $section := .Section | default (trim .RelPermalink "/") }}
+  {{ $parts := where (.Resources.ByType "page") ".Params.active" "!=" false }}
+  {{ if eq $section "research" }}
+    <h1>Research</h1>
+    <div class="research-layout">
+      <aside id="research-overview">{{ with .Resources.GetMatch "research-overview.md" }}{{ .Content }}{{ end }}</aside>
+      <div>
+        {{ range $parts }}{{ if ne .File.ContentBaseName "research-overview" }}
+          <section class="topic prose" id="{{ .File.ContentBaseName }}" tabindex="-1">
+            <h2>{{ .Title }}</h2>
+            {{ with .Params.subtitle }}<p class="pub-date">{{ trim . " -" }}</p>{{ end }}
+            {{ .Content }}
+          </section>
+        {{ end }}{{ end }}
+      </div>
+    </div>
+  {{ else if eq $section "post" }}
+    {{ partial "article" . }}
+  {{ else }}
+    {{ range $parts }}
+      {{ if eq $section "contact" }}
+        {{ partial "contact-panel" (dict "page" . "home" false) }}
+      {{ else if eq $section "publication" }}
+        {{ partial "papers" . }}
+      {{ else }}
+        <section id="{{ .File.ContentBaseName }}"><h1>{{ .Title }}</h1>{{ if eq $section "people" }}{{ partial "members" (dict "page" $ "section" .) }}{{ else }}{{ .Content }}{{ end }}</section>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

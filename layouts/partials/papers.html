@@ -1,0 +1,18 @@
+<section id="{{ .File.ContentBaseName }}">
+  <div class="bar">
+    <h1>{{ .Title }}</h1>
+    <label hidden id="years">Year <select id="filter-year"><option value="">All years</option></select></label>
+  </div>
+  <div id="paper-count" role="status"></div>
+  {{/* Add stable anchors to the rendered Markdown lists. Preserve numbering when filtering. */}}
+  {{ $body := .Content | string }}
+  {{ range $group, $list := findRE "(?s)<ol[^>]*>.*?</ol>" $body }}
+    {{ $prefix := cond (eq $group 0) "journal" "conference" }}
+    {{ range $i, $li := findRE "(?s)<li>.*?</li>" $list }}
+      {{ $year := index (findRE "(19|20)[0-9]{2}" ($li | plainify)) 0 | default "" }}
+      {{ $tag := printf "<li id=\"%s-%d\" value=\"%d\" data-year=\"%s\">" $prefix (add 1 $i) (add 1 $i) $year }}
+      {{ $body = replace $body $li (replace $li "<li>" $tag) 1 }}
+    {{ end }}
+  {{ end }}
+  {{ $body | safeHTML }}
+</section>
