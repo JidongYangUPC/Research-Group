@@ -10,11 +10,11 @@ role: Professor of Geophysics
 
 # Organizations/Affiliations
 organizations:
-  - name: China University of Petroleum
+  - name: China University of Petroleum (East China)
     url: 'https://www.upc.edu.cn/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include distributed robotics, mobile computing and programmable matter.
+bio: Jidong Yang is a professor of geophysics at China University of Petroleum (East China). His research focuses on seismic wave propagation, seismic imaging, and full-waveform inversion.
 
 interests:
 - Exploration Seismology： Gaussian beam migration, least-squares migration, elastic reverse-time migration, attenuation related modeling, imaging and inversion
@@ -70,7 +70,7 @@ user_groups:
 ---
 
 ---
-We are a group of Computational Seismology at China University of Petroleum (East China). We are working on the high-resolution seismic imaging and inversion for different-scale targets: (1) near-surface structure (<5km),  (2) deep and ultra-deep hydrocarbon reservoir (6km~10km), (3) earthquake rupture, (4) crust/mantle structure.
+We are the Computational Seismology Group at China University of Petroleum (East China). We use high-resolution seismic imaging and inversion to study targets at different scales, including (1) near-surface structures (&lt;5 km), (2) deep and ultra-deep hydrocarbon reservoirs (6–10 km), (3) earthquake rupture processes, and (4) crustal and mantle structures.
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/resume.pdf" "newtab" >}}resumé{{< /staticref >}}.
 

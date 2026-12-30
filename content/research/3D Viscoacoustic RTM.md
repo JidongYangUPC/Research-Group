@@ -64,4 +64,4 @@ Due to the introduction of an imaginary unit in the dispersion term, the forward
 
 The analytic property of the extrapolated source and receiver wavefields allows us to explicitly separate up- and downgoing waves. A causal imaging condition is implemented by crosscorrelating downgoing source and upgoing receiver wavefields to remove low-wavenumber artifacts in migrated images. Numerical examples demonstrate that our viscoacoustic RTM approach is capable of producing subsurface reflectivity images with correct spatial locations as well as amplitudes.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://library.seg.org/doi/full/10.1190/geo2018-0050.1?casa_token=0NjdYICK9W0AAAAA%3ATyRFxYIO9tJ0xrSsBOTUWjnxBm8RiCSyAd79e2juITkfu4X9u5Uc9JzrA2HybjIz_aGfc2625Q)
+[Read the paper](https://doi.org/10.1190/geo2018-0050.1)

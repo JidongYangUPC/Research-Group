@@ -35,4 +35,4 @@ A variety of types of manuscripts will be considered: Original Research, Methods
 8)  Hydrocarbon source and accumulation mechanisms for deep and ultra-deep petroleum system
 
 
-A detailed introduction can [click this link.](https://www.frontiersin.org/research-topics/40481/the-state-of-art-techniques-of-seismic-imaging-for-the-deep-and-ultra-deep-hydrocarbon-reservoirs--)
+[View the research topic](https://www.frontiersin.org/research-topics/40481/the-state-of-art-techniques-of-seismic-imaging-for-the-deep-and-ultra-deep-hydrocarbon-reservoirs--)

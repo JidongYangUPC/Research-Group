@@ -79,7 +79,8 @@
       {{- range findRE "(?s)<li id=\"[^\"]+\"[^>]*>.*?</li>" $papers -}}
         {{- $id := index (split . "\"") 1 -}}
         {{- $kind := cond (hasPrefix $id "journal-") "Journal paper" "Conference abstract" -}}
-        {{- $name := printf "%s %s" $kind (index (split $id "-") 1) -}}
+        {{- $number := index (split . "\"") 3 -}}
+        {{- $name := printf "%s %s" $kind $number -}}
         {{- $index = $index | append (dict "objectID" $id "permalink" (print $permalink "#" $id) "relpermalink" (print $rel_permalink "#" $id) "section" "publication" "title" $name "content" (plainify . | htmlUnescape)) -}}
       {{- end -}}
       {{- $content = "Journal papers and international conference abstracts" -}}

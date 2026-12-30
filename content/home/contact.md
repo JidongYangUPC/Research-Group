@@ -28,13 +28,13 @@ content:
   email: jidong.yang@upc.edu.cn
   phone: 15964210517
   address:
-    street: No.66 Changjiang West Road
+    street: No. 66 Changjiang West Road
     city: Qingdao
     region: Shandong
-    postcode: '94305'
+    postcode: '266580'
     country: China
     country_code: CN
-  directions: Enter Building Comprehensive laboratory and take the stairs to Office D313 on Floor 3
+  directions: Room 447, Yifu Building
   appointment_url: 'https://calendly.com'
   contact_links:
     - icon: linkedin

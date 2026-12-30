@@ -13,7 +13,7 @@ authors:
 date: "2023-08-10"
 
 # Summary. An optional shortened abstract.
-summary: The Journal of Geophysics and Engineering is proposing a special topic entitled “Cutting-edge techniques of seismic imaging and model building in attenuating and anisotropic media”. 
+summary: The Journal of Geophysics and Engineering issued a call for papers for the special topic “Cutting-edge techniques of seismic imaging and model building in attenuating and anisotropic media”.
 
 tags: [News]
 

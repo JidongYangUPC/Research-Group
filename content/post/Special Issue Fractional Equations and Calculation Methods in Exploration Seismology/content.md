@@ -20,7 +20,7 @@ design:
 
 A special issue of [*Fractal and Fractional*](https://www.mdpi.com/journal/fractalfract) (ISSN 2504-3110). This special issue belongs to the section "[Mathematical Physics](https://www.mdpi.com/journal/fractalfract/sections/Mathematical_Physics)".
 
-Deadline for manuscript submissions: **27 June 2024** | Viewed by 134
+**Submissions closed on 31 December 2024.** The original deadline was 27 June 2024. The original call for papers is reproduced below.
 
 
 ## Special Issue Information
@@ -64,7 +64,7 @@ Please visit the [Instructions for Authors](https://www.mdpi.com/journal/fractal
 
 ## Published Papers
 
-This special issue is now open for submission.
+Submissions closed on 31 December 2024.
 
 
-A detailed introduction can [click this link.](https://www.mdpi.com/journal/fractalfract/special_issues/A77GX60FC5)
+[View the special issue](https://www.mdpi.com/journal/fractalfract/special_issues/A77GX60FC5)

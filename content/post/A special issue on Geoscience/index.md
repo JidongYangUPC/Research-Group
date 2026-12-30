@@ -2,7 +2,7 @@
 # Files in this folder represent a Widget Page
 type: widget_page
 
-title: "A special issue on Geoscience The State-of-Art Methods and Case Studies in Exploration Seismology"
+title: "Geosciences special issue — The State-of-Art Methods and Case Studies in Exploration Seismology"
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -13,7 +13,7 @@ authors:
 date: "2022-05-23"
 
 # Summary. An optional shortened abstract.
-summary: This Special Issue invites contributions from a broad range of theoretical innovations, optimized methodology, and case studies in exploration seismology. 
+summary: This Special Issue invited contributions from a broad range of theoretical innovations, optimized methodology, and case studies in exploration seismology.
 
 tags: [News]
 

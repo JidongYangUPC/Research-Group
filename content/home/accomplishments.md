@@ -34,19 +34,19 @@ item:
 - certificate_url:
   date_start: "2017-01-01"
   date_end: ""
-  description: "Geophysical Journal International, Geophysics, Computer & Geosciences,Geophysical Prospecting, Journal of Applied Geophysics, Exploration Geophysics, Surveys in Geophysics,IEEE TGRS, Pure and Applied Geophysics, Journal of Computational Physics, Journal of the Acoustical Society of America, Journal of Petroleum science and engineering"
+  description: "Geophysical Journal International, Geophysics, Computers & Geosciences, Geophysical Prospecting, Journal of Applied Geophysics, Exploration Geophysics, Surveys in Geophysics, IEEE TGRS, Pure and Applied Geophysics, Journal of Computational Physics, Journal of the Acoustical Society of America, Journal of Petroleum Science and Engineering"
   organization: Geophysical Journals
-  organization_url: https://www.frontiersin.org/journals/earth-science
+  organization_url: ""
   title: Peer reviewer
   url: ""
 - certificate_url:
   date_end: ""
   date_start: "2018-01-01"
   description: FWI and imaging section reviewer for SEG abstracts
-  organization: Society of Economic Geologists
+  organization: Society of Exploration Geophysicists
   organization_url: https://seg.org/
   title: SEG Annual Meeting reviewer
-  url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
+  url: ""
 - certificate_url:
   date_end: "2018-01-01"
   date_start: "2017-01-01"

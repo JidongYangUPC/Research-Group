@@ -1,6 +1,6 @@
 ---
 title: "Outlier noise attenuation method using compressive sensing"
-summary: We present an outlier denoising method that uses a novel statistics-based mask strategy for compressive sensing(CS). 
+summary: We present an outlier denoising method that uses a novel statistics-based mask strategy for compressive sensing (CS).
 subtitle:  "- 2023-01-09" 
 authors:
 - Weiqi Wang
@@ -62,4 +62,4 @@ A statistical analysis for seismic data amplitudes was first used to identify th
 
 This optimized mask strategy converts an outlier denoising problem into a data reconstruction problem. Finally, a sparsely constrained inverse problem was solved using a soft-threshold iteration solver to recover signals at the null locations. The feasibility and adaptability of our approach were demonstrated through numerical experiments for synthetic and field data.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://www.mdpi.com/2072-4292/15/2/447/htm#)
+[Read the paper](https://www.mdpi.com/2072-4292/15/2/447/htm#)

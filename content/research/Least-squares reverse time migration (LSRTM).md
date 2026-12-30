@@ -1,7 +1,7 @@
 ---
 title: "Least-squares reverse time migration (LSRTM)"
 subtitle:  "- 2022-03-09"
-summary: We present an integrative analysis for the 2020 Stanley earthquake using state-of-the-art methods in seismology and remote sensing.  
+summary: We present an elastic least-squares imaging method for tilted transversely isotropic media and apply it to land multicomponent and marine pressure data.
 authors:
 - Jidong Yang
 - Biaolong Hua
@@ -53,6 +53,6 @@ We present an elastic least-squares imaging method for tilted transversely isotr
 
 {{< research-figure src="Least-squares reverse time migration (LSRTM).assets/featured.png" alt="Least-squares reverse time migration (LSRTM) — research figure" >}}
 
-Unlike traditional RTM, we use the relative perturbations to the product of density and squared axial (compressional/shear) velocities as reflectivity models (Δln C33 and Δln C55), and estimate them by solving a linear inverse problem. Numerical experiments illustrate that subsurface reflectors can be well resolved in adjoint images for land multicomponent data, because of the presence of both P- and S-waves in seismograms. Least-squares migration helps to further improve spatial resolution and image amplitudes. Since there are no direct S-waves in marine streamer data, adjoint RTM images of Δln C55 are mainly resolved with the converted S-waves and are not as good as those in Δln C33 images. By approximating the Hessian inverse, least-squares migration allows us to take advantage of the weak converted PSP-waves and improve the Δln C55 image quality.
+Unlike traditional RTM, we use the relative perturbations to the product of density and squared axial (compressional/shear) velocities as reflectivity models (Δln C<sub>33</sub> and Δln C<sub>55</sub>), and estimate them by solving a linear inverse problem. Numerical experiments illustrate that subsurface reflectors can be well resolved in adjoint images for land multicomponent data, because of the presence of both P- and S-waves in seismograms. Least-squares migration helps to further improve spatial resolution and image amplitudes. Since there are no direct S-waves in marine streamer data, adjoint RTM images of Δln C<sub>55</sub> are mainly resolved with the converted S-waves and are not as good as those in Δln C<sub>33</sub> images. By approximating the Hessian inverse, least-squares migration allows us to take advantage of the weak converted PSP-waves and improve the Δln C<sub>55</sub> image quality.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://link.springer.com/article/10.1007/s10712-020-09588-3)
+[Read the paper](https://link.springer.com/article/10.1007/s10712-020-09588-3)

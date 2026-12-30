@@ -1,6 +1,6 @@
 ---
 title: "Wave mode separation in the poroelastic medium"
-summary: We present a method that can separate S wave, fast and slow P waves completely in poroelastic medium.
+summary: We present a method that can completely separate the fast P wave, slow P wave, and S wave in a poroelastic medium.
 subtitle: " - 2022-12-01"
 
 authors:
@@ -59,4 +59,4 @@ We propose a method based on the eigenform analysis to completely separate the f
 
 Because the propagation characteristic of a slow P wave is different from that of a fast P wave and S wave, the wavefield separation methods in the elastic medium cannot be directly applied to produce a complete wave-mode separation. We first use the Helmholtz decomposition to compute the P- and S-mode potential wavefields to separate the two wave modes. Then, the eigenvalues and eigenvectors of the P-wave potentials for the solid and fluid phases are calculated. Using the eigenvectors, we can construct the separation operators to extract fast and slow P waves. Numerical experiments illustrate that the fast and slow P waves not only can be separated completely, but also have the same amplitudes and phases as the coupled P-wave potentials.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://library.seg.org/doi/abs/10.1190/geo2022-0075.1?journalCode=gpysa7)
+[Read the paper](https://library.seg.org/doi/abs/10.1190/geo2022-0075.1?journalCode=gpysa7)

@@ -1,7 +1,7 @@
 ---
 title: Velocity and attenuation models of the BP gas reservoir
 subtitle: 
-summary: This is a gas reservoir model with both P-wave velocity and Qp parameters. 
+summary: This dataset contains P-wave velocity and quality factor (Qₚ) models for a gas reservoir.
 authors:
 - admin
 tags: [Models]
@@ -14,11 +14,11 @@ image:
   preview_only: true
 ---
 
-This is a gas reservoir model with both P-wave velocity and Qp parameters. We build this model by modifying the right part of the original BP model, which can be used for seismic modeling, migration and inversion study. 
+This dataset contains P-wave velocity and quality factor (Qₚ) models for a gas reservoir. We constructed the models by modifying the right-hand portion of the original BP model for seismic modeling, migration, and inversion studies.
 
-The model files are RSF format. The detailed RSF format is shown in the Madagascar software website (www.ahay.org). 
+The files are provided in RSF format. The Madagascar website (www.ahay.org) describes the RSF file format.
 
-Access to the data and a detailed description can [click this link.](https://github.com/JidongYangUPC/Velocity-and-attenuation-models-of-BP-Gas-Reservoir1.0)
+The data and documentation are available on [GitHub](https://github.com/JidongYangUPC/Velocity-and-attenuation-models-of-BP-Gas-Reservoir1.0).
 
 ![P-wave velocity model of the BP gas reservoir](./vp.png)
 
@@ -89,7 +89,7 @@ volume = {125},
 number = {6},
 pages = {e2019JB019129},
 keywords = {seismic attenuation, seismic inversion, computational seismology},
-doi = {https://doi.org/10.1029/2019JB019129},
+doi = {10.1029/2019JB019129},
 url = {https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2019JB019129},
 eprint = {https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2019JB019129},
 note = {e2019JB019129 10.1029/2019JB019129},

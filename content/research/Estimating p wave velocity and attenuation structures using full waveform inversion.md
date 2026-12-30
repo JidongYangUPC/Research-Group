@@ -49,10 +49,10 @@ projects:
 #slides: example
 ---
 
-We present a novel passive-source monitoring approach using vector-based elastic time-reversal imaging.
+We jointly estimate P-wave velocity and the seismic quality factor Q using a time-domain, complex-valued viscoacoustic wave equation. We derive sensitivity kernels for both parameters using the adjoint-state method.
 
-{{< research-figure src="Estimating p wave velocity and attenuation structures using full waveform inversion.assets/featured.png" alt="Estimating p wave velocity and attenuation structures using full waveform inversion — research figure" >}}
+{{< research-figure src="Estimating p wave velocity and attenuation structures using full waveform inversion.assets/featured.png" alt="Reference, initial, and inverted P-wave velocity and Q models for the SEG/EAGE Overthrust experiment." caption="Viscoacoustic full-waveform inversion of the SEG/EAGE Overthrust model. The left and right columns show P-wave velocity and Q, respectively. The rows show the reference models (a, b), initial models (c, d), and inversion results (e, f)." >}}
 
-By solving the elastic wave equation using observed multicomponent records as boundary conditions, we first compute back-propagated elastic wavefields in the subsurface. Then, we separate the extrapolated wavefields into compressional (P-wave) and shear (S-wave) modes using the vector Helmholtz decomposition. A zero-lag cross-correlation imaging condition is applied to the separated pure-mode vector wavefields to produce passive-source images. To capture the propagation of microseismic fracture and earthquake rupture, we modify the traditional zero-lag cross-correlation imaging condition by summing the multiplication of the separated P and S wavefields within local time windows, which enables us to capture the temporal and spatial evolution of earthquake rupture.
+A preconditioned L-BFGS algorithm reduces the leakage of velocity structure into the estimated Q model. We test the method on the SEG/EAGE Overthrust model.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://academic.oup.com/gji/article/216/1/726/5151337?login=false)
+[Read the paper](https://doi.org/10.1029/2019JB019129)

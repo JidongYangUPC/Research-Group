@@ -86,7 +86,7 @@ item:
   organization:  Society of Exploration Geophysicists
   organization_url: 
   title: SEG/Anadarko scholarship
-  url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
+  url: ""
 - certificate_url: 
   date_end: ""
   date_start: "2018-08-01"

@@ -52,8 +52,9 @@
     <div class="bar"><h2>Publications</h2><a class="more" href="/publication/">All papers →</a></div>
     {{ with (site.GetPage "/publication/index.md").Resources.GetMatch "publications.md" }}
     <ol class="papers">
-      {{ range $i, $item := first 3 (findRE "(?s)<li>.*?</li>" (index (findRE "(?s)<ol[^>]*>.*?</ol>" .Content) 0)) }}
-        <li><a href="/publication/#journal-{{ add $i 1 }}">{{ $item | replaceRE "(?s)</?(li|p)>" "" | replaceRE "<a [^>]+>|</a>" "" | safeHTML }}</a></li>
+      {{ range $item := first 3 (findRE "(?s)<li id=\"journal-[^\"]+\"[^>]*>.*?</li>" (partial "papers" .)) }}
+        {{ $id := index (split $item "\"") 1 }}
+        <li><a href="/publication/#{{ $id }}">{{ $item | replaceRE "(?s)<li [^>]*>|</li>|</?p>" "" | replaceRE "<a [^>]+>|</a>" "" | safeHTML }}</a></li>
       {{ end }}
     </ol>
     {{ end }}

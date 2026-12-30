@@ -18,7 +18,7 @@ design:
 ---
 
 
-Seismic imaging is a powerful tool for petroleum exploration and monitoring, contributing to the discovery of most large oil and gas fields in the world. With the rapid development of the oil and gas industry, exploration targets are becoming increasingly complex, including onshore deep/ultra-deep carbonate reservoirs, offshore subsalt traps, overthrust- and strike-slip-fault-associated reservoirs, and unconventional shale gas. In these environments, seismic attenuation and anisotropy are non-negligible and has a large impact on imaging and model building. Attenuation leads to phase dispersion and energy dissipation, and anisotropy results in different propagation speeds in different directions. Without correcting for these effects, any estimated velocity model and migrated image will have inaccurate or totally wrong kinematic and dynamic information, especially for deep and ultra-deep targets that require long-distance propagation to illuminate. To date, many attenuation compensation and anisotropy correction techniques have been used in seismic data processing. However, with the increasing complexity of the exploration targets, early methodologies might have some limitations.
+Seismic imaging is a powerful tool for petroleum exploration and monitoring, contributing to the discovery of most large oil and gas fields in the world. With the rapid development of the oil and gas industry, exploration targets are becoming increasingly complex, including onshore deep/ultra-deep carbonate reservoirs, offshore subsalt traps, overthrust- and strike-slip-fault-associated reservoirs, and unconventional shale gas. In these environments, seismic attenuation and anisotropy are non-negligible and have a large impact on imaging and model building. Attenuation leads to phase dispersion and energy dissipation, and anisotropy results in different propagation speeds in different directions. Without correcting for these effects, any estimated velocity model and migrated image will have inaccurate or totally wrong kinematic and dynamic information, especially for deep and ultra-deep targets that require long-distance propagation to illuminate. To date, many attenuation compensation and anisotropy correction techniques have been used in seismic data processing. However, with the increasing complexity of the exploration targets, early methodologies might have some limitations.
 
 The goal of this Special Issue is to publish cutting-edge research on seismic imaging and model building in attenuating and anisotropic media. To this end, we welcome manuscripts addressing all aspects of seismic processing, imaging, and inversion methods associated with attenuation and anisotropy, including new developments of accurate wave equations, novel signal processing techniques for Q compensation, anisotropic velocity analysis and tomography, multiple-parameter full-waveform inversion for Q, anisotropy and velocity model building, advanced ray-based and wave-equation migration methods, least-squares migration, and deep-learning methods for attenuation and anisotropy estimation approaches, as well as representative case studies in land and marine exploration areas.
 
@@ -58,7 +58,7 @@ Xi'an Jiaotong University
 
 ### Deadline:
 
-The deadline for manuscript submissions is 31 December 2023
+Archived call for papers. The original submission deadline was 31 December 2023.
 
 ### Submission instructions:
 
@@ -70,4 +70,4 @@ For the full instructions to authors submitting to this journal, click [here](ht
 Submit your article using our submission site, [here](https://mc.manuscriptcentral.com/jge).
 
 
-A detailed introduction can [click this link.](https://academic.oup.com/jge/pages/techniques-of-seismic-imaging-and-model-building-in-attenuating-and-anisotropic-media)
+[View the special topic](https://academic.oup.com/jge/pages/techniques-of-seismic-imaging-and-model-building-in-attenuating-and-anisotropic-media)

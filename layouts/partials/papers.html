@@ -10,8 +10,14 @@
     {{ $prefix := cond (eq $group 0) "journal" "conference" }}
     {{ range $i, $li := findRE "(?s)<li>.*?</li>" $list }}
       {{ $year := index (findRE "(19|20)[0-9]{2}" ($li | plainify)) 0 | default "" }}
-      {{ $tag := printf "<li id=\"%s-%d\" value=\"%d\" data-year=\"%s\">" $prefix (add 1 $i) (add 1 $i) $year }}
-      {{ $body = replace $body $li (replace $li "<li>" $tag) 1 }}
+      {{/* Citation numbers follow the current order. Permanent link keys survive insertions. */}}
+      {{ $key := md5 $li }}
+      {{ with findRE "<!--ref:[0-9]+-->" $li 1 }}
+        {{ $key = replaceRE "[^0-9]" "" (index . 0) }}
+      {{ end }}
+      {{ $tag := printf "<li id=\"%s-%s\" value=\"%d\" data-year=\"%s\">" $prefix $key (add 1 $i) $year }}
+      {{ $clean := replaceRE "[ ]*<!--ref:[0-9]+-->" "" $li }}
+      {{ $body = replace $body $li (replace $clean "<li>" $tag) 1 }}
     {{ end }}
   {{ end }}
   {{ $body | safeHTML }}

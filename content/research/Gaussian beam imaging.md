@@ -1,7 +1,7 @@
 ---
 title: "Gaussian beam imaging"
 subtitle:  "- 2021-11-15"
-summary: we parameterize the wave equation with an angle-dependent reflectivity, and derive the corresponding linearized forward modeling and adjoint migration operators.   
+summary: We parameterize the wave equation with an angle-dependent reflectivity, and derive the corresponding linearized forward modeling and adjoint migration operators.
 authors:
 - Jidong Yang
 - Jianping Huang
@@ -53,6 +53,6 @@ We parameterize the wave equation with an angle-dependent reflectivity, and deri
 
 {{< research-figure src="Gaussian beam imaging.assets/featured.png" alt="Gaussian beam imaging — research figure" >}}
 
-Because Gaussian Beam migration naturally incorporates propagation directions in wavefield extrapolation, we compute the Green’s function using the Gaussian beam summation method. To improve the common-image gather (CIG) quality for low-fold and low-SNR data, a shaping regularization over the half-opening angles is introduced in the conjugate gradient scheme to iteratively update the angle-dependent reflectivity model. A flattening-enhanced summation is used to compute the stacked images by accounting for the depth moveout of CIGs caused by velocity errors, and produces constructive stacking results.
+Because Gaussian beam migration naturally incorporates propagation directions in wavefield extrapolation, we compute the Green’s function using the Gaussian beam summation method. To improve the common-image gather (CIG) quality for low-fold and low-SNR data, a shaping regularization over the half-opening angles is introduced in the conjugate gradient scheme to iteratively update the angle-dependent reflectivity model. A flattening-enhanced summation is used to compute the stacked images by accounting for the depth moveout of CIGs caused by velocity errors, and produces constructive stacking results.
 
-A detailed introduction can be downloaded and viewed as a pdf, or [click this link.](https://link.springer.com/article/10.1007/s10712-021-09676-y)
+[Read the paper](https://link.springer.com/article/10.1007/s10712-021-09676-y)
