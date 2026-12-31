@@ -2,7 +2,7 @@
 # Files in this folder represent a Widget Page
 type: widget_page
 
-title: "傅承义青年科技奖"
+title: "杨继东教授荣获傅承义青年科技奖"
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here

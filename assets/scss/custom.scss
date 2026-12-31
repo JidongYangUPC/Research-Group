@@ -203,22 +203,27 @@ time,.pub-date {font:600 15px/1.55 "Segoe UI",sans-serif;color:$teal;letter-spac
 .topic {border-bottom:1px solid $line;padding:44px 0}
 .topic:first-child {padding-top:0}
 .topic h2 {font-size:clamp(30px,2.65vw,40px);margin-bottom:8px}
-.prose p,.prose ul,.prose ol {max-width:74ch}
 .prose {line-height:1.78;font-size:18px}
 .prose a:not(:has(img)),.contact-block dd a,.profile p a {text-decoration:underline}
 .prose a:hover {text-decoration-thickness:2px}
 .prose h3,.detail h2 {margin:30px 0 14px}
 .prose figure,.detail figure {margin-block:28px}
-.prose img,.detail img {margin-inline:auto;background:white;max-height:92vh;object-fit:contain}
+.prose figure img,.detail figure img {width:100%;background:white}
 .prose figure a img,.detail figure a img {cursor:zoom-in}
 figcaption {color:$muted;display:flex;gap:12px;justify-content:space-between;font-size:15px;line-height:1.5;border-top:1px solid $line;margin-top:16px;padding:10px 0}
 figcaption a {white-space:nowrap}
 .detail {max-width:940px;margin-inline:auto}
 .detail h1 {font-size:clamp(33px,3.4vw,51px);margin:26px 0 20px}
 .meta {border-bottom:1px solid $line;margin-bottom:28px;padding-bottom:20px;font-size:15px}
-.detail .prose>p,.detail .prose>ul,.detail .prose>ol,.detail .prose>h2,.detail .prose>h3 {margin-inline:auto;width:100%;max-width:760px}
 .detail .prose>ul,.detail .prose>ol {margin-bottom:22px;padding-left:1.5em}
 .detail .actions {margin:22px 0}
+.detail .news-photos {margin-block:28px}
+.detail .news-photos figure {margin:0 0 18px}
+.detail .news-photos figcaption {margin-top:8px;padding-block:8px}
+.detail .news-photos p:empty {margin:0}
+@media (min-width:761px) {
+  .detail .news-photos {display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:24px}
+}
 pre {background:$mist;border-left:3px solid $teal;padding:22px 26px;margin:0 0 28px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Consolas,monospace}
 .copy {display:block;margin-left:auto;padding:7px 12px;font-size:15px;font-weight:600;color:$teal;border:1px solid $line;border-bottom:0}
 .copy:hover {background:$mist}

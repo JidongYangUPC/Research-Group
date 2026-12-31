@@ -146,7 +146,7 @@ design:
 
 59. J. Sun, **Jidong Yang**, J. Huang, Y. Yu, Z. Li, C. Zhao, 2023. LsmGANs: Image-Domain Least-Squares Migration Using a New Framework of Generative Adversarial Networks. *IEEE Transactions on Geoscience and Remote Sensing*, 61, 1–13. <!--ref:44-->
 
-60. Sun,  J., **Yang, J.\***, Li, Z.,  Huang, J., Luo, X., Xu, J., 2023. Intelligent AVA Inversion Using a  Convolution Neural Network Trained with Pseudo-Well Datasets. *Surveys in Geophysics*, 44, 1075–1105. <!--ref:2-->
+60. J. Sun, **Jidong Yang\***, Z. Li, J. Huang, X. Luo, J. Xu, 2023. Intelligent AVA Inversion Using a Convolution Neural Network Trained with Pseudo-Well Datasets. *Surveys in Geophysics*, 44, 1075–1105. <!--ref:2-->
 
 61. L.-L. Zhang, Y. Zhao, L. Liu, K. Chen, J.-H. Zuo, Y.-X. Wang, **Jidong Yang**, 2023. Extracting angle-domain common-image gathers in VTI media using ansiotropic-Helmholtz P/S wave-mode decomposition. *Petroleum Science*, 20(3), 1546–1561. <!--ref:43-->
 
@@ -158,75 +158,75 @@ design:
 
 65. C. Chen, **Jidong Yang**, X.-R. Mu, Z.-C. Li, J.-P. Huang, 2023. 2D Q-compensated multi-component elastic Gaussian beam migration. *Petroleum Science*, 20(1), 230–240. <!--ref:39-->
 
-66. Hu,  Z., **Yang, J.\***, Han, L.,  Huang, J., Qin, S., Sun, J., Yu, Y., 2023. Modeling seismic wave propagation  in the Loess Plateau using a viscoacoustic wave equation with explicitly  expressed quality factor. *Frontiers in Earth Science*, 10,  1069166. <!--ref:3-->
+66. Z. Hu, **Jidong Yang\***, L. Han, J. Huang, S. Qin, J. Sun, Y. Yu, 2023. Modeling seismic wave propagation in the Loess Plateau using a viscoacoustic wave equation with explicitly expressed quality factor. *Frontiers in Earth Science*, 10, 1069166. <!--ref:3-->
 
-67. Wang,  W., **Yang, J.\***, Huang,  J., Li, Z., & Sun, M., 2023. Outlier Denoising Using a Novel  Statistics-Based Mask Strategy for Compressive Sensing. *Remote Sensing*, 15(2),  447. <!--ref:4-->
+67. W. Wang, **Jidong Yang\***, J. Huang, Z. Li, M. Sun, 2023. Outlier Denoising Using a Novel Statistics-Based Mask Strategy for Compressive Sensing. *Remote Sensing*, 15(2), 447. <!--ref:4-->
 
-68. Sun,  J., **Yang, J.\***, Li, Z.,  Huang, J., Xu, J., Zhuang, S., 2023. Reflection and diffraction separation in  the dip-angle common-image gathers using convolutional neural network. *Geophysics*,  88(1), WA281-WA291. <!--ref:5-->
+68. J. Sun, **Jidong Yang\***, Z. Li, J. Huang, J. Xu, S. Zhuang, 2023. Reflection and diffraction separation in the dip-angle common-image gathers using convolutional neural network. *Geophysics*, 88(1), WA281-WA291. <!--ref:5-->
 
-69. Tian,  Y., **Yang, J.\***, Li, Z.,  Huang, J., Qin, S., 2023. Hierarchical wave-mode separation in the  poroelastic medium using eigenform analysis. *Geophysics*, 88(1),  T33-T44. <!--ref:6-->
+69. Y. Tian, **Jidong Yang\***, Z. Li, J. Huang, S. Qin, 2023. Hierarchical wave-mode separation in the poroelastic medium using eigenform analysis. *Geophysics*, 88(1), T33-T44. <!--ref:6-->
 
 70. 祝贺君, 刘沁雅, **杨继东**, 2023. 地震学全波形反演进展. *地球与行星物理论评*, 54(3), 287-317. <!--ref:1-->
 
-71. **Yang,  J.**, Huang, J., Zhu, H., McMechan, G. and Li, Z., 2022. An Efficient and  Stable High‐Resolution Seismic Imaging Method: Point‐Spread Function  Deconvolution. *Journal of Geophysical Research: Solid Earth*,  127(7), e2021JB023281. <!--ref:7-->
+71. **Jidong Yang**, J. Huang, H. Zhu, G. McMechan, Z. Li, 2022. An Efficient and Stable High‐Resolution Seismic Imaging Method: Point‐Spread Function Deconvolution. *Journal of Geophysical Research: Solid Earth*, 127(7), e2021JB023281. <!--ref:7-->
 
-72. Luo,  B., Zhu, H., **Yang, J.**, Lay, T.,  Ye, L., Lu, Z., Lumley, D., 2022. Detecting and Locating Aftershocks for the  2020 *M<sub>w</sub>* 6.5 Stanley,  Idaho, Earthquake Using Convolutional Neural Networks. *Seismological Research Letters*, 93(6), 3266–3277. <!--ref:8-->
+72. B. Luo, H. Zhu, **Jidong Yang**, T. Lay, L. Ye, Z. Lu, D. Lumley, 2022. Detecting and Locating Aftershocks for the 2020 <i>M<sub>w</sub></i> 6.5 Stanley, Idaho, Earthquake Using Convolutional Neural Networks. *Seismological Research Letters*, 93(6), 3266–3277. <!--ref:8-->
 
-73. **Yang, J.**, Huang, J., Xu, J. and Zhao, Y., 2022. Quantitative error analysis for  the least-squares imaging. *IEEE  Transactions on Geoscience and Remote Sensing*, 60, pp. 1-10. <!--ref:9-->
+73. **Jidong Yang**, J. Huang, J. Xu, Y. Zhao, 2022. Quantitative error analysis for the least-squares imaging. *IEEE Transactions on Geoscience and Remote Sensing*, 60, pp. 1-10. <!--ref:9-->
 
-74. **Yang, J.**, Xu, J., Huang, J., Yu, Y.,  Sun, J., 2022. The connection of velocity and impedance sensitivity kernels  with scattering-angle filtering and its application in full waveform  inversion. *Frontiers in Earth Science*, 10, 961750. <!--ref:10-->
+74. **Jidong Yang**, J. Xu, J. Huang, Y. Yu, J. Sun, 2022. The connection of velocity and impedance sensitivity kernels with scattering-angle filtering and its application in full waveform inversion. *Frontiers in Earth Science*, 10, 961750. <!--ref:10-->
 
-75. **Yang, J.**, Huang, J., Zhu, H., McMechan, G., Li, Z., 2022. Introduction to  a Two‐Way Beam Wave Method and Its Applications in Seismic Imaging. *Journal  of Geophysical Research: Solid Earth*, 127(6), e2021JB023357. <!--ref:11-->
+75. **Jidong Yang**, J. Huang, H. Zhu, G. McMechan, Z. Li, 2022. Introduction to a Two‐Way Beam Wave Method and Its Applications in Seismic Imaging. *Journal of Geophysical Research: Solid Earth*, 127(6), e2021JB023357. <!--ref:11-->
 
-76. Zhang,  D., Huang, J., **Yang, J.**, Li, Z.C., Zhuang, S.B. and Li, Q.Y., 2022. A  fast space-time-domain Gaussian beam migration approach using the dominant  frequency approximation. *Petroleum Science*, 19(4),  pp. 1555-1565. <!--ref:12-->
+76. D. Zhang, J. Huang, **Jidong Yang**, Z. C. Li, S. B. Zhuang, Q. Y. Li, 2022. A fast space-time-domain Gaussian beam migration approach using the dominant frequency approximation. *Petroleum Science*, 19(4), pp. 1555-1565. <!--ref:12-->
 
-77. Zhuang,  S., Huang, J., **Yang, J**. and Li, Z.C., 2022. A computational method for  wide-azimuth 3D dip-angle gathers using Gaussian beam migration. *Petroleum  Science*, 19(5), pp. 2081-2094. <!--ref:13-->
+77. S. Zhuang, J. Huang, **Jidong Yang**, Z. C. Li, 2022. A computational method for wide-azimuth 3D dip-angle gathers using Gaussian beam migration. *Petroleum Science*, 19(5), pp. 2081-2094. <!--ref:13-->
 
-78. **Yang,  J.**, Zhu, H., Lay, T., Niu, Y., Ye, L., Lu, Z., Luo, B., Kanamori, H.,  Huang, J. and Li, Z., 2021. Multifault opposing‐dip strike‐slip and  normal‐fault rupture during the 2020 M<sub>w</sub> 6.5 Stanley, Idaho earthquake. *Geophysical Research Letters*, 48(10), e2021GL092510. <!--ref:14-->
+78. **Jidong Yang**, H. Zhu, T. Lay, Y. Niu, L. Ye, Z. Lu, B. Luo, H. Kanamori, J. Huang, Z. Li, 2021. Multifault opposing‐dip strike‐slip and normal‐fault rupture during the 2020 M<sub>w</sub> 6.5 Stanley, Idaho earthquake. *Geophysical Research Letters*, 48(10), e2021GL092510. <!--ref:14-->
 
-79. **Yang,  J.**, Huang, J., Li, Z., Zhu, H., McMechan, G., Zhang, J., Hu, C. and Zhao,  Y., 2021. Mitigating Velocity Errors in Least-Squares Imaging Using  Angle-Dependent Forward and Adjoint Gaussian Beam Operators. *Surveys in Geophysics*, 42, 1305–1346. <!--ref:15-->
+79. **Jidong Yang**, J. Huang, Z. Li, H. Zhu, G. McMechan, J. Zhang, C. Hu, Y. Zhao, 2021. Mitigating Velocity Errors in Least-Squares Imaging Using Angle-Dependent Forward and Adjoint Gaussian Beam Operators. *Surveys in Geophysics*, 42, 1305–1346. <!--ref:15-->
 
-80. **Yang,  J.**, Huang, J., Li, Z., Zhu, H., McMechan, G.A. and Luo, X., 2021.  Approximating the Gauss-Newton Hessian Using a Space-Wavenumber Filter and  its Applications in Least-Squares Seismic Imaging. *IEEE Transactions on  Geoscience and Remote Sensing*, 60, pp. 1–13. <!--ref:16-->
+80. **Jidong Yang**, J. Huang, Z. Li, H. Zhu, G. A. McMechan, X. Luo, 2021. Approximating the Gauss-Newton Hessian Using a Space-Wavenumber Filter and its Applications in Least-Squares Seismic Imaging. *IEEE Transactions on Geoscience and Remote Sensing*, 60, pp. 1–13. <!--ref:16-->
 
-81. **Yang,  J.**, Huang, J., Zhu, H., Li, Z. and Dai, N., 2021. Viscoacoustic reverse  time migration with a robust space-wavenumber domain attenuation compensation  operator. *Geophysics*, 86(5), pp. S339-S353. <!--ref:17-->
+81. **Jidong Yang**, J. Huang, H. Zhu, Z. Li, N. Dai, 2021. Viscoacoustic reverse time migration with a robust space-wavenumber domain attenuation compensation operator. *Geophysics*, 86(5), pp. S339-S353. <!--ref:17-->
 
-82. **Yang,  J.**, Zhu, H., Li, X., Ren, L. and Zhang, S., 2020. Estimating P Wave  Velocity and Attenuation Structures Using Full Waveform Inversion Based on a  Time Domain Complex‐Valued Viscoacoustic Wave Equation: The Method. *Journal  of Geophysical Research: Solid Earth*, 125(6), e2019JB019129. <!--ref:18-->
+82. **Jidong Yang**, H. Zhu, X. Li, L. Ren, S. Zhang, 2020. Estimating P Wave Velocity and Attenuation Structures Using Full Waveform Inversion Based on a Time Domain Complex‐Valued Viscoacoustic Wave Equation: The Method. *Journal of Geophysical Research: Solid Earth*, 125(6), e2019JB019129. <!--ref:18-->
 
-83. Zhu,  H., Stern, R. and **Yang, J.**, 2020. Seismic evidence for  subduction-induced mantle flows underneath Middle America. *Nature Communications*, 11, 2075. <!--ref:19-->
+83. H. Zhu, R. Stern, **Jidong Yang**, 2020. Seismic evidence for subduction-induced mantle flows underneath Middle America. *Nature Communications*, 11, 2075. <!--ref:19-->
 
-84. Zhu,  H., Li, X., **Yang, J.**, Stern, R.J. and Lumley, D.E., 2020. Poloidal- and Toroidal-Mode Mantle Flows Underneath the Cascadia Subduction Zone. *Geophysical  Research Letters*, 47(14), e2020GL087530. <!--ref:20-->
+84. H. Zhu, X. Li, **Jidong Yang**, R. J. Stern, D. E. Lumley, 2020. Poloidal- and Toroidal-Mode Mantle Flows Underneath the Cascadia Subduction Zone. *Geophysical Research Letters*, 47(14), e2020GL087530. <!--ref:20-->
 
-85. Zhu,  H., **Yang, J.** and Li, X., 2020. Azimuthal anisotropy of the North  American upper mantle based on full waveform inversion. *Journal of  Geophysical Research: Solid Earth*, 125(2), e2019JB018432. <!--ref:21-->
+85. H. Zhu, **Jidong Yang**, X. Li, 2020. Azimuthal anisotropy of the North American upper mantle based on full waveform inversion. *Journal of Geophysical Research: Solid Earth*, 125(2), e2019JB018432. <!--ref:21-->
 
-86. **Yang,  J.**, Zhu, H. and Lumley, D., 2020. Time‐Lapse Imaging of Coseismic  Ruptures for the 2019 Ridgecrest Earthquakes Using Multiazimuth  Backprojection With Regional Seismic Data and a 3‐D Crustal Velocity Model. *Geophysical  Research Letters*, 47(9), e2020GL087181. <!--ref:22-->
+86. **Jidong Yang**, H. Zhu, D. Lumley, 2020. Time‐Lapse Imaging of Coseismic Ruptures for the 2019 Ridgecrest Earthquakes Using Multiazimuth Backprojection With Regional Seismic Data and a 3‐D Crustal Velocity Model. *Geophysical Research Letters*, 47(9), e2020GL087181. <!--ref:22-->
 
-87. **Yang,  J.**, Hua, B., Williamson, P., Zhu, H., McMechan, G. and Huang, J., 2020.  Elastic Least-Squares Imaging in Tilted Transversely Isotropic Media for  Multicomponent Land and Pressure Marine Data. *Surveys in Geophysics*, 41, 805–833. <!--ref:23-->
+87. **Jidong Yang**, B. Hua, P. Williamson, H. Zhu, G. McMechan, J. Huang, 2020. Elastic Least-Squares Imaging in Tilted Transversely Isotropic Media for Multicomponent Land and Pressure Marine Data. *Surveys in Geophysics*, 41, 805–833. <!--ref:23-->
 
-88. **Yang,  J.**, Zhu, H., McMechan, G., Zhang, H. and Zhao, Y., 2019. Elastic  least-squares reverse time migration in vertical transverse isotropic media. *Geophysics*,  84(6), pp. S539-S553. <!--ref:24-->
+88. **Jidong Yang**, H. Zhu, G. McMechan, H. Zhang, Y. Zhao, 2019. Elastic least-squares reverse time migration in vertical transverse isotropic media. *Geophysics*, 84(6), pp. S539-S553. <!--ref:24-->
 
-89. **Yang,  J.** and Zhu, H., 2019. Viscoacoustic least-squares reverse time migration  using a time-domain complex-valued wave equation. *Geophysics*,  84(5), pp. S479-S499. <!--ref:25-->
+89. **Jidong Yang**, H. Zhu, 2019. Viscoacoustic least-squares reverse time migration using a time-domain complex-valued wave equation. *Geophysics*, 84(5), pp. S479-S499. <!--ref:25-->
 
-90. **Yang,  J.**, Zhang, H., Zhao, Y. and Zhu, H., 2019. Elastic wavefield separation  in anisotropic media based on eigenform analysis and its application in  reverse-time migration. *Geophysical Journal International*, 217(2), pp. 1290-1313. <!--ref:26-->
+90. **Jidong Yang**, H. Zhang, Y. Zhao, H. Zhu, 2019. Elastic wavefield separation in anisotropic media based on eigenform analysis and its application in reverse-time migration. *Geophysical Journal International*, 217(2), pp. 1290-1313. <!--ref:26-->
 
-91. **Yang,  J.** and Zhu, H., 2019. Locating and monitoring microseismicity, hydraulic  fracture and earthquake rupture using elastic time-reversal imaging. *Geophysical  Journal International*, 216(1), pp. 726-744. <!--ref:27-->
+91. **Jidong Yang**, H. Zhu, 2019. Locating and monitoring microseismicity, hydraulic fracture and earthquake rupture using elastic time-reversal imaging. *Geophysical Journal International*, 216(1), pp. 726-744. <!--ref:27-->
 
-92. **Yang,  J.** and Zhu, H., 2018. Viscoacoustic reverse time migration using a  time-domain complex-valued wave equation. *Geophysics*, 83(6),  pp. S505-S519. <!--ref:28-->
+92. **Jidong Yang**, H. Zhu, 2018. Viscoacoustic reverse time migration using a time-domain complex-valued wave equation. *Geophysics*, 83(6), pp. S505-S519. <!--ref:28-->
 
-93. **Yang,  J.** and Zhu, H., 2018. A time-domain complex-valued wave equation for  modelling visco-acoustic wave propagation. *Geophysical Journal International*, 215(2), pp. 1064-1079. <!--ref:29-->
+93. **Jidong Yang**, H. Zhu, 2018. A time-domain complex-valued wave equation for modelling visco-acoustic wave propagation. *Geophysical Journal International*, 215(2), pp. 1064-1079. <!--ref:29-->
 
-94. **Yang,  J.**, Zhu, H., Wang, W., Zhao, Y. and Zhang, H., 2018. Isotropic elastic  reverse time migration using the phase- and amplitude-corrected vector P- and S-wavefields. *Geophysics*, 83(6), pp. S489-S503. <!--ref:30-->
+94. **Jidong Yang**, H. Zhu, W. Wang, Y. Zhao, H. Zhang, 2018. Isotropic elastic reverse time migration using the phase- and amplitude-corrected vector P- and S-wavefields. *Geophysics*, 83(6), pp. S489-S503. <!--ref:30-->
 
-95. **Yang,  J.**, Zhu, H., McMechan, G. and Yue, Y., 2018. Time-domain least-squares  migration using the Gaussian beam summation method. *Geophysical Journal  International*, 214(1), pp. 548-572. <!--ref:31-->
+95. **Jidong Yang**, H. Zhu, G. McMechan, Y. Yue, 2018. Time-domain least-squares migration using the Gaussian beam summation method. *Geophysical Journal International*, 214(1), pp. 548-572. <!--ref:31-->
 
-96. **Yang,  J.**, Zhu, H., Huang, J. and Li, Z., 2018. 2D isotropic elastic Gaussian-beam  migration for common-shot multicomponent records. *Geophysics*,  83(2), pp. S127-S140. <!--ref:32-->
+96. **Jidong Yang**, H. Zhu, J. Huang, Z. Li, 2018. 2D isotropic elastic Gaussian-beam migration for common-shot multicomponent records. *Geophysics*, 83(2), pp. S127-S140. <!--ref:32-->
 
-97. **Yang,  J.** and Zhu, H., 2018. A practical data-driven optimization strategy for  Gaussian beam migration. *Geophysics*, 83(1), pp. S81-S92. <!--ref:33-->
+97. **Jidong Yang**, H. Zhu, 2018. A practical data-driven optimization strategy for Gaussian beam migration. *Geophysics*, 83(1), pp. S81-S92. <!--ref:33-->
 
 98. **杨继东**, 黄建平, 李振春, 王欣, 2016. 基于匹配追踪稀疏分解的高斯束成像方法. *地球物理学进展*, 31(3), pp. 1237–1245. <!--ref:34-->
 
 99. 黄建平, **杨继东\***, 李振春, 李辉峰, 2016. 基于有效邻域波场近似的起伏地表保幅高斯束偏移. *地球物理学报*, 59(6), pp. 2245-2256. <!--ref:35-->
 
-100. **Yang,  J.**, Huang, J., Wang, X. and Li, Z., 2015. An amplitude-preserved adaptive  focused beam seismic migration method. *Petroleum Science*,  12(3), pp. 417-427. <!--ref:36-->
+100. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2015. An amplitude-preserved adaptive focused beam seismic migration method. *Petroleum Science*, 12(3), pp. 417-427. <!--ref:36-->
 
 101. **杨继东**, 黄建平, 王欣, 李振春, 段心意, 2015. 复杂地表条件下叠前菲涅尔束偏移方法. *地球物理学报*, 58(10), pp. 3758-3770. <!--ref:37-->
 
@@ -278,54 +278,54 @@ design:
 
 18. **Jidong Yang**, J. Huang, H. Zhu, G. McMechan, 2023. Bridging the gap between ray-based and wave-equation methods: A new two-way beam wave equation approach. *84th EAGE Annual Conference & Exhibition*, 2023(1), pp. 1–5. <!--ref:26-->
 
-19. **Yang, J.**, Xu, J. and Huang, J., 2022, June. A Coherent-Stacking-Based Least-Squares  Migration Scheme for Imaging Deep Structures. In 83rd EAGE Annual Conference  & Exhibition, Vol. 2022, No. 1, pp. 1-5. <!--ref:1-->
+19. **Jidong Yang**, J. Xu, J. Huang, 2022, June. A Coherent-Stacking-Based Least-Squares Migration Scheme for Imaging Deep Structures. In *83rd EAGE Annual Conference & Exhibition*, Vol. 2022, No. 1, pp. 1-5. <!--ref:1-->
 
-20. **Yang,  J.**, Huang, J., Li, Z., Zhu, H. and Dai, N., 2021, September. A stable  space-wavenumber attenuation compensation method for viscoacoustic  reverse-time migration. In First International Meeting for Applied Geoscience  & Energy, pp. 2724-2728. <!--ref:2-->
+20. **Jidong Yang**, J. Huang, Z. Li, H. Zhu, N. Dai, 2021, September. A stable space-wavenumber attenuation compensation method for viscoacoustic reverse-time migration. In *First International Meeting for Applied Geoscience & Energy*, pp. 2724-2728. <!--ref:2-->
 
-21. **Yang,  J.**, Huang, J., Li, Z., Zhu, H. and McMechan, G., 2021, September.  Angle-domain least-squares Gaussian beam migration. First International  Meeting for Applied Geoscience & Energy pp. 2704-2708. <!--ref:3-->
+21. **Jidong Yang**, J. Huang, Z. Li, H. Zhu, G. McMechan, 2021, September. Angle-domain least-squares Gaussian beam migration. *First International Meeting for Applied Geoscience & Energy*, pp. 2704-2708. <!--ref:3-->
 
-22. **Yang,  J.**, Hua, B., Williamson, P., Zhu, H., McMechan, G., Huang, J. and Li, Z.,  2021, October. Estimating Subsurface P- and S-wave Reflectivities using Elastic TTI Least-Squares Reverse-Time Migration. In 82nd EAGE Annual  Conference & Exhibition. 2021 (1), pp. 1-5. <!--ref:4-->
+22. **Jidong Yang**, B. Hua, P. Williamson, H. Zhu, G. McMechan, J. Huang, Z. Li, 2021, October. Estimating Subsurface P- and S-wave Reflectivities using Elastic TTI Least-Squares Reverse-Time Migration. In *82nd EAGE Annual Conference & Exhibition*. 2021 (1), pp. 1-5. <!--ref:4-->
 
-23. **Yang,  J.**, Zhu, H., Lay, T., Niu, Y., Ye, L., Lu, Z., Luo, B., Kanamori, H.,  Huang, J. and Li, Z., 2021, December. Multi-fault rupture during the 2020  M<sub>w</sub> 6.5 Stanley, Idaho earthquake. AGU Fall Meeting. <!--ref:5-->
+23. **Jidong Yang**, H. Zhu, T. Lay, Y. Niu, L. Ye, Z. Lu, B. Luo, H. Kanamori, J. Huang, Z. Li, 2021, December. Multi-fault rupture during the 2020 M<sub>w</sub> 6.5 Stanley, Idaho earthquake. *AGU Fall Meeting*. <!--ref:5-->
 
-24. **Yang,  J.**, Zhu, H. and Lumley, D., 2020. Coseismic rupture process of 2019  Ridgecrest earthquake sequence computed using regional back-projection with a  3D crustal velocity model. AGU Fall Meeting, pp. S037-0001. <!--ref:6-->
+24. **Jidong Yang**, H. Zhu, D. Lumley, 2020. Coseismic rupture process of 2019 Ridgecrest earthquake sequence computed using regional back-projection with a 3D crustal velocity model. *AGU Fall Meeting*, pp. S037-0001. <!--ref:6-->
 
-25. **Yang,  J.** and Zhu, H., 2019. Imaging earthquake rupture using elastic  reverse-time migration and its application for 2014 M<sub>w</sub> 6.1 South Napa  earthquake. AGU Fall Meeting, pp. S31C-0517. <!--ref:7-->
+25. **Jidong Yang**, H. Zhu, 2019. Imaging earthquake rupture using elastic reverse-time migration and its application for 2014 M<sub>w</sub> 6.1 South Napa earthquake. *AGU Fall Meeting*, pp. S31C-0517. <!--ref:7-->
 
-26. **Yang,  J.** and Zhu, H., 2019. Isotropic elastic reverse-time migration using  impedance sensitivity kernel. SEG Technical Program Expanded Abstracts, pp.  4440-4444. <!--ref:8-->
+26. **Jidong Yang**, H. Zhu, 2019. Isotropic elastic reverse-time migration using impedance sensitivity kernel. *SEG Technical Program Expanded Abstracts*, pp. 4440-4444. <!--ref:8-->
 
-27. **Yang,  J.**, Zhu, H., Zhao, Y. and Zhang, J., 2019. Elastic reverse-time migration  using phase- and amplitude-corrected vector P- and S-wavefields. SEG 2018  Workshop: SEG Seismic Imaging Workshop, pp. 32-36. <!--ref:9-->
+27. **Jidong Yang**, H. Zhu, Y. Zhao, J. Zhang, 2019. Elastic reverse-time migration using phase- and amplitude-corrected vector P- and S-wavefields. *SEG 2018 Workshop: SEG Seismic Imaging Workshop*, pp. 32-36. <!--ref:9-->
 
-28. **Yang,  J.** and Zhu, H., 2019. Q-compensated reverse-time migration using a new  time-domain viscoacoustic wave equation. SEG 2018 Workshop: SEG Seismic  Imaging Workshop, pp. 37-41. <!--ref:10-->
+28. **Jidong Yang**, H. Zhu, 2019. Q-compensated reverse-time migration using a new time-domain viscoacoustic wave equation. *SEG 2018 Workshop: SEG Seismic Imaging Workshop*, pp. 37-41. <!--ref:10-->
 
-29. **Yang,  J.** and Zhu, H., 2018. Locating and monitoring hydraulic fracturing and  earthquake rupture using elastic reverse-time migration. AGUFM,  pp. NS31B-0746. <!--ref:11-->
+29. **Jidong Yang**, H. Zhu, 2018. Locating and monitoring hydraulic fracturing and earthquake rupture using elastic reverse-time migration. *AGUFM*, pp. NS31B-0746. <!--ref:11-->
 
-30. **Yang,  J.** and Zhu, H., 2018. Least-squares reverse time migration using the  impedance-sensitivity kernel. SEG Technical Program Expanded Abstracts, pp.  4488-4492. <!--ref:12-->
+30. **Jidong Yang**, H. Zhu, 2018. Least-squares reverse time migration using the impedance-sensitivity kernel. *SEG Technical Program Expanded Abstracts*, pp. 4488-4492. <!--ref:12-->
 
-31. **Yang,  J.** and Zhu, H., 2018. Time-domain least-squares Gaussian beam migration  with L1 regularization. SEG Technical Program Expanded Abstracts, pp.  4266-4270. <!--ref:13-->
+31. **Jidong Yang**, H. Zhu, 2018. Time-domain least-squares Gaussian beam migration with L1 regularization. *SEG Technical Program Expanded Abstracts*, pp. 4266-4270. <!--ref:13-->
 
-32. **Yang,  J.** and Zhu, H., 2018. Low-frequency compensation and its application in  full-waveform inversion. SEG Technical Program Expanded Abstracts, pp.  1304-1308. <!--ref:14-->
+32. **Jidong Yang**, H. Zhu, 2018. Low-frequency compensation and its application in full-waveform inversion. *SEG Technical Program Expanded Abstracts*, pp. 1304-1308. <!--ref:14-->
 
-33. **Yang,  J.** and Zhu, H., 2018. A new time-domain wave equation for viscoacoustic  modeling and imaging. SEG Technical Program Expanded Abstracts, pp.  3793-3797. <!--ref:15-->
+33. **Jidong Yang**, H. Zhu, 2018. A new time-domain wave equation for viscoacoustic modeling and imaging. *SEG Technical Program Expanded Abstracts*, pp. 3793-3797. <!--ref:15-->
 
-34. **Yang,  J.**, Zhang, S. and Zhu, H., 2017. Isotropic elastic wavefields  decomposition using fast Poisson solvers. SEG Technical Program Expanded  Abstracts, pp. 4716-4720. <!--ref:16-->
+34. **Jidong Yang**, S. Zhang, H. Zhu, 2017. Isotropic elastic wavefields decomposition using fast Poisson solvers. *SEG Technical Program Expanded Abstracts*, pp. 4716-4720. <!--ref:16-->
 
-35. **Yang,  J.** and Zhu, H., 2017. Least-squares Gaussian beam migration in time-space  domain. SEG Technical Program Expanded Abstracts, pp. 4711-4715. <!--ref:17-->
+35. **Jidong Yang**, H. Zhu, 2017. Least-squares Gaussian beam migration in time-space domain. *SEG Technical Program Expanded Abstracts*, pp. 4711-4715. <!--ref:17-->
 
-36. **Yang,  J.**, Zhu, H., Huang, J. and Li, Z., 2016. Elastic Fresnel beam migration  for areas with irregular topography. SEG Technical Program Expanded  Abstracts, pp. 4351-4356. <!--ref:18-->
+36. **Jidong Yang**, H. Zhu, J. Huang, Z. Li, 2016. Elastic Fresnel beam migration for areas with irregular topography. *SEG Technical Program Expanded Abstracts*, pp. 4351-4356. <!--ref:18-->
 
-37. **Yang,  J.**, Zhu, H., Huang, J. and Li, Z., 2016. Study of data-driven  optimization strategy for beam migration. SEG Technical Program Expanded  Abstracts, pp. 4316-4320. <!--ref:19-->
+37. **Jidong Yang**, H. Zhu, J. Huang, Z. Li, 2016. Study of data-driven optimization strategy for beam migration. *SEG Technical Program Expanded Abstracts*, pp. 4316-4320. <!--ref:19-->
 
-38. **Yang,  J.**, Huang, J., Wang, X. and Li, Z., 2015. High SNR Gaussian beam  migration based on matching pursuit sparse decomposition. SEG Technical  Program Expanded Abstracts, pp. 4308-4312. <!--ref:20-->
+38. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2015. High SNR Gaussian beam migration based on matching pursuit sparse decomposition. *SEG Technical Program Expanded Abstracts*, pp. 4308-4312. <!--ref:20-->
 
-39. **Yang,  J.**, Huang, J., Wang, X. and Li, Z., 2015. Prestack depth migration method  using the time-space Gaussian beam. SEG Technical Program Expanded Abstracts,  pp. 4303-4307. <!--ref:21-->
+39. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2015. Prestack depth migration method using the time-space Gaussian beam. *SEG Technical Program Expanded Abstracts*, pp. 4303-4307. <!--ref:21-->
 
-40. **Yang,  J.**, Huang, J., Wang, X. and Li, Z., 2015. Fresnel beam depth migration  from the irregular topography. SEG Technical Program Expanded Abstracts, pp.  4318-4322. <!--ref:22-->
+40. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2015. Fresnel beam depth migration from the irregular topography. *SEG Technical Program Expanded Abstracts*, pp. 4318-4322. <!--ref:22-->
 
-41. **Yang,  J.**, Huang, J., Wang, X. and Li, Z., 2015. Common-shot elastic Gaussian  beam depth migration. SEG Technical Program Expanded Abstracts, pp.  2159-2164. <!--ref:23-->
+41. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2015. Common-shot elastic Gaussian beam depth migration. *SEG Technical Program Expanded Abstracts*, pp. 2159-2164. <!--ref:23-->
 
-42. **Yang,  J.**, Huang, J., Wang, X., Li, Z. and Yang, Y., 2015. Data-driven Gaussian  beam migration based on local similarity analysis. 77th EAGE Conference and  Exhibition, Volume 2015, No. 1, pp. 1-5. <!--ref:24-->
+42. **Jidong Yang**, J. Huang, X. Wang, Z. Li, Y. Yang, 2015. Data-driven Gaussian beam migration based on local similarity analysis. *77th EAGE Conference and Exhibition*, Volume 2015, No. 1, pp. 1-5. <!--ref:24-->
 
-43. **Yang, J.**, Huang, J., Wang, X. and Li, Z., 2014.  Amplitude-preserved Gaussian beam migration based on wave field approximation  in effective vicinity under rugged topography condition. SEG Technical  Program Expanded Abstracts, pp. 3852-3856. <!--ref:25-->
+43. **Jidong Yang**, J. Huang, X. Wang, Z. Li, 2014. Amplitude-preserved Gaussian beam migration based on wave field approximation in effective vicinity under rugged topography condition. *SEG Technical Program Expanded Abstracts*, pp. 3852-3856. <!--ref:25-->
 
 </div>

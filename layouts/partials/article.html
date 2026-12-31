@@ -3,7 +3,7 @@
   <a class="more" href="/{{ .Section }}/">← {{ if $data }}Datasets{{ else }}News{{ end }}</a>
   <h1>{{ .Title }}</h1>
   <div class="meta">
-    {{ partial "date" . }}{{ partial "byline" . }}
+    {{ partial "date" . }}{{ with .Params.event_location }}<span>{{ . }}</span>{{ end }}{{ partial "byline" . }}
     {{ with .Params.updated }}<span>Updated {{ time.Format "Jan 2, 2006" . }}</span>{{ end }}
     {{ range .GetTerms "tags" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
   </div>

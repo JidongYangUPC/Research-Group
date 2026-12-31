@@ -5,7 +5,7 @@ headless: true
 # Order that this section appears on the page.
 weight: 79
 
-title: 傅承义青年科技奖
+title: 杨继东教授荣获傅承义青年科技奖
 subtitle: ''
 
 
@@ -16,7 +16,6 @@ design:
   view: citation
   columns: '1'
 ---
-
 
 2023 年 10 月 13 日至 17 日，中国地球科学联合学术年会在珠海召开。15 日下午，中国地球物理学会十一届二次理事扩大会暨颁奖典礼在珠海国际会展中心隆重举行，中国石油大学（华东）地球科学与技术学院杨继东教授荣获2023年度 “傅承义青年科技奖”，以表彰其在地球物理领域的成绩。
 
